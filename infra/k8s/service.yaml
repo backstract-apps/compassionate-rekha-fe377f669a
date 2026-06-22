@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: compassionate-rekha-fe377f669a-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: compassionate-rekha-fe377f669a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
